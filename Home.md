@@ -13,7 +13,7 @@ If I am able to access user data with their login, one of these such screens wil
 
 Architecture and Technologies:
 `Javascript` to render front-end visualization and interact with Spotify API
-`D3 or ThreeJS` for special visualizations
+`D3` or `ThreeJS` for special visualizations
 
 Implementation Timeline:
 Day 1:
