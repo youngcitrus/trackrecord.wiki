@@ -11,7 +11,7 @@ Wireframes/Layout:
 Interface will be a 2D visualization that scrolls up or down to different renderings of information.
 If I am able to access user data with their login, one of these such screens will render their own listening information.
 
-![](blob:https://whimsical.com/e541f7e4-c8a6-42b1-a925-f94f255b1336)
+![Wireframe](blob:https://whimsical.com/e541f7e4-c8a6-42b1-a925-f94f255b1336)
 
 Architecture and Technologies:
 `Javascript` to render front-end visualization and interact with Spotify API
